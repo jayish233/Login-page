@@ -43,7 +43,7 @@
     color: rgb(105, 102, 102);
     background-color: antiquewhite;
     padding: 5px;
-    margin-top: 40px;
+    margin-top: 30px;
     margin-left: 120px;
     border-radius: 5px;
     border-color: antiquewhite;
@@ -53,5 +53,4 @@ h1{
     background-color: rgb(110, 107, 107);
     color: rgb(179, 167, 152);
     margin-left: 50px;
-    margin-top: px;
 }
